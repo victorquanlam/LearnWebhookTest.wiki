@@ -1,2 +1,2 @@
 Welcome to the LearnWebhookTest wiki!
-This is for Azure Development
+This is for Azure Development.
